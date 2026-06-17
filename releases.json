@@ -3,17 +3,17 @@
     {
       "version": "1.0.0",
       "released": "2025-01-15",
-      "framework": ["8.0", "9.0"],
+      "framework": ["8.0", "9.0"]
     },
     {
       "version": "1.1.0",
       "released": "2025-04-02",
-      "framework": ["9.0", "9.4"],
+      "framework": ["9.0", "9.4"]
     },
     {
       "version": "2.0.0",
       "released": "2025-06-10",
-      "framework": ["9.4", "10.0", 10.1],
+      "framework": ["9.4", "10.0", 10.1]
     }
   ]
 }
